@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm Diogo 👋
 
-<!--
-**dioScar90/dioScar90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend-focused Full Stack Developer based in Brazil 🇧🇷
 
-Here are some ideas to get you started:
+I build modern web applications using React and TypeScript, with a strong backend foundation in .NET, PHP and Node.
+Focused on performance, usability, and delivering real-world solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+**Frontend**
+
+* React
+* TypeScript
+* JavaScript
+
+**Backend**
+
+* .NET (ASP.NET Core)
+* PHP
+* Node
+
+**Databases**
+
+* SQL Server
+* PostgreSQL
+
+---
+
+## 🧠 What I Do
+
+* Build responsive and user-friendly web applications
+* Develop and integrate REST APIs
+* Modernize legacy systems into scalable web solutions
+* Focus on clean architecture and performance
+
+---
+
+## ⭐ Featured Project
+
+### ICorte App
+
+Full stack application built with React and ASP.NET Core
+
+🔗 Live: https://icorte.netlify.app
+🔗 Frontend: https://github.com/dioScar90/icorte-app
+🔗 Backend: https://github.com/dioScar90/ICorteApi
+
+---
+
+## 📫 Contact
+
+* Email: [diogols@live.com](mailto:diogols@live.com)
+* LinkedIn: https://linkedin.com/in/dioScar90
+
+---
+
+## ⚡ About Me
+
+* Strong experience in real-world business systems
+* Background in both frontend and backend development
+* Comfortable working in remote and product-driven environments
